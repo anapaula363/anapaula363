@@ -7,8 +7,6 @@
 ⚙️ Aprendendo C, lógica de programação e fundamentos da computação
 🧠 Construindo uma base sólida em algoritmos, matemática e pensamento computacional
 
-⸻
-
 🚀 Sobre mim
 
 Minha trajetória na tecnologia está apenas começando.
@@ -19,7 +17,6 @@ Neste momento, estou focada em fortalecer meus fundamentos antes de avançar par
 
 Acredito que aprender tecnologia não é apenas escrever código — é desenvolver a capacidade de pensar, investigar, testar, errar, corrigir e construir soluções.
 
-⸻
 
 📚 Atualmente estudando
 
@@ -32,7 +29,6 @@ Acredito que aprender tecnologia não é apenas escrever código — é desenvol
 * 🧠 Pensamento computacional
 * 📊 Análise e resolução de problemas
 
-⸻
 
 🛠️ Tecnologias em aprendizado
 
@@ -48,7 +44,6 @@ Ferramentas
 
 Git GitHub VS Code
 
-⸻
 
 🚀 Projetos
 
@@ -68,7 +63,6 @@ O projeto envolve conceitos relacionados a:
 
 Este projeto representa uma das primeiras etapas da minha jornada prática na Computação.
 
-⸻
 
 🎯 Meu objetivo
 
@@ -81,7 +75,6 @@ Quero evoluir gradualmente em programação, matemática, algoritmos, sistemas e
 Não estou apenas aprendendo a programar.
 Estou aprendendo a pensar como uma cientista da computação.
 
-⸻
 
 📈 Minha jornada
 
@@ -99,7 +92,6 @@ Aqui pretendo documentar:
 
 Um commit de cada vez. 🚀
 
-⸻
 
 📫 Onde me encontrar
 
@@ -107,6 +99,5 @@ Um commit de cada vez. 🚀
 
 📚 FIAP — Ciência da Computação
 
-⸻
 
 ⭐ Obrigada por visitar meu perfil!
